@@ -284,7 +284,7 @@ Contributions are welcome in the form of code, documentation, testing, or sugges
 5. **Test Your Changes**: Ensure that all tests pass and add new ones if necessary.
 6. **Submit a Pull Request**: Once you're happy with your changes, submit a pull request to the main repository for review. Provide a clear description of the changes and reference any related issues.
 
-For detailed instructions on how to set up your development environment, please refer to the [Installation](#Installation) section of the README.
+For detailed instructions on how to set up your development environment, please refer to the [Installation](#Installation) section.
 
 ---
 
