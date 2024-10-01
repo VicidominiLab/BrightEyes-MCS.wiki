@@ -322,6 +322,4 @@ The authors are thanked for their valuable contributions. Below is a breakdown o
 
 
 - A Compact and Effective Photon-Resolved Image Scanning Microscope. _Giorgio Tortarolo, Alessandro Zunino, Simonluca Piazza, Mattia Donato, Sabrina Zappone, Agnieszka Pierzyńska-Mach, Marco Castello, Giuseppe Vicidomini_ 
-bioRxiv 2023.07.28.549477; doi: https://doi.org/10.1101/2023.07.28.549477
-
-
+[Advanced Photonics, Vol. 6, Issue 1](https://www.spiedigitallibrary.org/journals/advanced-photonics/volume-6/issue-1), 016003 (January 2024). doi: https://doi.org/10.1117/1.AP.6.1.016003
