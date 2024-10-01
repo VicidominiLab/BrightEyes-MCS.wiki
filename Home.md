@@ -83,7 +83,7 @@ BrightEyes-MCS supports only FPGA from NI. At the moment the bitfile are built f
 
 **Warning!! To avoid any damage of your equipment, please verify that the pinout described in I/O Table are compatible with your actual system.**
 
-## I/O table
+## Input & Output connections
 The I/O table depeands by the firmware. The tables are available on the documentations of [BrightEyes-MCSLL](https://github.com/VicidominiLab/BrightEyes-MCSLL)
 
 
