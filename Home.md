@@ -265,7 +265,7 @@ It is present during the installation phase a graphical tool to download and ext
 In case of issues it is possible download directly from the repository of [BrightEyes-MCSLL](https://github.com/VicidominiLab/BrightEyes-MCSLL).
 
 
-## Community Guidelines
+# Community Guidelines
 
 We welcome contributions to BrightEyes-MCS from the community. Below are the general guidelines for those who want to get involved:
 
@@ -273,9 +273,7 @@ We welcome contributions to BrightEyes-MCS from the community. Below are the gen
 2. **Reporting Issues**: You can report any bugs, issues, or feature requests by opening a new issue on the GitHub repository. Please ensure that you include as much detail as possible, including steps to reproduce the issue and your environment details (operating system, Python version, hardware setup).
 3. **Seeking Support**: For questions or technical assistance, you can start a discussion in the "Discussions" tab of the repository, or check the FAQ section in the project's documentation. For immediate support or collaborations, you can contact the developers through the contact information provided on the project website.
 
----
-
-## Contributing
+# Contributing
 
 Contributions are welcome in the form of code, documentation, testing, or suggestions. Here's how you can contribute:
 
