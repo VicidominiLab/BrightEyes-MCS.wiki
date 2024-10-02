@@ -52,10 +52,6 @@ This is where the shortcut will be created
 
 # brighteyes\_mcs
 
-<a id="brighteyes_mcs.dumm"></a>
-
-# brighteyes\_mcs.dumm
-
 <a id="brighteyes_mcs.gui.console_widget"></a>
 
 # brighteyes\_mcs.gui.console\_widget
