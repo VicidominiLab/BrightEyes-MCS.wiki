@@ -260,9 +260,19 @@ The commands are intuitive, and the software highlights possible error of config
 The documentation of the [API](https://github.com/VicidominiLab/BrightEyes-MCS/wiki/API) is present in the [Wiki](https://github.com/VicidominiLab/BrightEyes-MCS/wiki/API).
 
 # Testing
-The installation batch, after the compilation check if the Brighteyes libraries made in Cython are correctly installed.
-It can be run manually from the root folder of BrightEyes-MCS inside the venv, by calling `python .\test\check_cython_lib.py`.
-As BrightEyes-MCS is strictly connected to the hardware, before connect to your microscope system it is strongly suggested to verify the output signal (expecially the analog output) with an oscilloscope. The step to follow are the one proposed in "Example of usage". 
+The installation batch, after the compilation check if the Brighteyes libraries made in Cython are correctly installed using the script `check_cython_lib.py`.
+
+The automated test can be run directly from the root folder of BrightEyes-MCS with the venv activated.
+
+```
+python .\test\check_cython_lib.py
+python .\test\test_spadfcsmanager.py
+python .\test\check_cython_lib.py
+python .\test\test_mainwindow.py
+
+```
+
+As BrightEyes-MCS is controlling hardware, before connect your microscope system to it, it is strongly suggested to verify the output signal (expecially the analog output) with an oscilloscope. The steps to follow are the one proposed in "Example of usage". 
 
 # License
 
