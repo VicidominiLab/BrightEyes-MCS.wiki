@@ -272,7 +272,7 @@ python .\test\test_mainwindow.py
 
 ```
 
-As BrightEyes-MCS is controlling hardware, before connect your microscope system to it, it is strongly suggested to verify the output signal (expecially the analog output) with an oscilloscope. The steps to follow are the one proposed in "Example of usage". 
+As BrightEyes-MCS is controlling hardware, before connect your microscope system to it, it is strongly suggested to verify the output signal (expecially the analog output) with an oscilloscope. The steps to follow are the ones proposed in "Example of usage". 
 
 # License
 
