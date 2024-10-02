@@ -1,53 +1,3 @@
-<a id="compile_cython"></a>
-
-# compile\_cython
-
-<a id="compile_cython.build_cython_with_vs"></a>
-
-#### build\_cython\_with\_vs
-
-```python
-def build_cython_with_vs()
-```
-
-Builds the Cython part of the code using Visual Studio (MSVC).
-
-<a id="compile_cython.build_cython_with_msys2"></a>
-
-#### build\_cython\_with\_msys2
-
-```python
-def build_cython_with_msys2(msys2_path)
-```
-
-Builds the Cython part of the code using MSYS2 (mingw32).
-
-<a id="create_links"></a>
-
-# create\_links
-
-<a id="create_links.path"></a>
-
-#### path
-
-This is where the shortcut will be created
-
-<a id="create_links.target"></a>
-
-#### target
-
-directory to which the shortcut is created
-
-<a id="create_links.path"></a>
-
-#### path
-
-This is where the shortcut will be created
-
-<a id="download_firmware"></a>
-
-# download\_firmware
-
 <a id="brighteyes_mcs"></a>
 
 # brighteyes\_mcs
@@ -2870,3 +2820,52 @@ um
 
 np.squeeze(data)
 
+<a id="compile_cython"></a>
+
+# compile\_cython
+
+<a id="compile_cython.build_cython_with_vs"></a>
+
+#### build\_cython\_with\_vs
+
+```python
+def build_cython_with_vs()
+```
+
+Builds the Cython part of the code using Visual Studio (MSVC).
+
+<a id="compile_cython.build_cython_with_msys2"></a>
+
+#### build\_cython\_with\_msys2
+
+```python
+def build_cython_with_msys2(msys2_path)
+```
+
+Builds the Cython part of the code using MSYS2 (mingw32).
+
+<a id="create_links"></a>
+
+# create\_links
+
+<a id="create_links.path"></a>
+
+#### path
+
+This is where the shortcut will be created
+
+<a id="create_links.target"></a>
+
+#### target
+
+directory to which the shortcut is created
+
+<a id="create_links.path"></a>
+
+#### path
+
+This is where the shortcut will be created
+
+<a id="download_firmware"></a>
+
+# download\_firmware
