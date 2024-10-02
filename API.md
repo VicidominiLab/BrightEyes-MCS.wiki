@@ -1,236 +1,6 @@
-<a id="compile_cython"></a>
-
-# compile\_cython
-
-<a id="compile_cython.build_cython_with_vs"></a>
-
-#### build\_cython\_with\_vs
-
-```python
-def build_cython_with_vs()
-```
-
-Builds the Cython part of the code using Visual Studio (MSVC).
-
-<a id="compile_cython.build_cython_with_msys2"></a>
-
-#### build\_cython\_with\_msys2
-
-```python
-def build_cython_with_msys2(msys2_path)
-```
-
-Builds the Cython part of the code using MSYS2 (mingw32).
-
-<a id="create_links"></a>
-
-# create\_links
-
-<a id="create_links.path"></a>
-
-#### path
-
-This is where the shortcut will be created
-
-<a id="create_links.target"></a>
-
-#### target
-
-directory to which the shortcut is created
-
-<a id="create_links.path"></a>
-
-#### path
-
-This is where the shortcut will be created
-
-<a id="download_firmware"></a>
-
-# download\_firmware
-
 <a id="brighteyes_mcs"></a>
 
 # brighteyes\_mcs
-
-<a id="brighteyes_mcs.dumm"></a>
-
-# brighteyes\_mcs.dumm
-
-<a id="brighteyes_mcs.gui.console_widget"></a>
-
-# brighteyes\_mcs.gui.console\_widget
-
-<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget"></a>
-
-## ConsoleWidget Objects
-
-```python
-class ConsoleWidget(RichJupyterWidget)
-```
-
-
-
-<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.push_vars"></a>
-
-#### push\_vars
-
-```python
-def push_vars(variableDict)
-```
-
-Given a dictionary containing name / value pairs, push those variables
-to the Jupyter console widget
-
-<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.clear"></a>
-
-#### clear
-
-```python
-def clear()
-```
-
-Clears the terminal
-
-<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.print_text"></a>
-
-#### print\_text
-
-```python
-def print_text(text)
-```
-
-Prints some plain text to the console
-
-<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.execute_command"></a>
-
-#### execute\_command
-
-```python
-def execute_command(command, hidden=False)
-```
-
-Execute a command in the frame of the console widget
-
-<a id="brighteyes_mcs.gui.dfd_widget"></a>
-
-# brighteyes\_mcs.gui.dfd\_widget
-
-<a id="brighteyes_mcs.gui.dfd_widget.showFLIM"></a>
-
-#### showFLIM
-
-```python
-def showFLIM(intensity,
-             lifetime,
-             bounds_Tau=None,
-             bounds_Int=None,
-             satFactor=0.657,
-             outOfBoundsHue=0.8,
-             invertColormap=False,
-             fig=None)
-```
-
-Display together the lifetime and intensity images with a proper colormap.
-Referring to the HSV color model:
-Intensity values are mapped in Value
-Lifetime values are mapped in Hue
-If the lifetime of a pixel is outside the interval [minInt, maxInt],
-that pixel is rendered with Hue outOfBoundsHue (default: violet)
-
-Input parameters
-intensityIm:        Pixel values are photon counts.
-lifetimeIm:         Pixel values are lifetime values.
-
-bounds_Tau
-    minTau:             minimum lifetime value of the colorbar
-    maxTau:             maximum lifetime value of the colorbar
-bounds_Int
-    minInt:             minimum intensity value of the colorbar
-    maxInt:             maximum intensity value of the colorbar
-invertColormap:     (False)
-outOfBoundsHue:      Hue to render the out of bounds pixels (0.8)
-satFactor:           The span of the Hue space (0.657)
-
-Last Modified May 2022 by Alessandro Zunino
-Based on the MATLAB function written by Giorgio Tortarolo
-
-<a id="brighteyes_mcs.gui.dfd_widget_design"></a>
-
-# brighteyes\_mcs.gui.dfd\_widget\_design
-
-<a id="brighteyes_mcs.gui.dict_to_tree"></a>
-
-# brighteyes\_mcs.gui.dict\_to\_tree
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel"></a>
-
-## TreeModel Objects
-
-```python
-class TreeModel(QAbstractItemModel)
-```
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.index"></a>
-
-#### index
-
-```python
-def index(row, column, index=QModelIndex())
-```
-
-Returns the index of the item in the model specified by the given row, column and parent index
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.parent"></a>
-
-#### parent
-
-```python
-def parent(index)
-```
-
-Returns the parent of the model item with the given index
-If the item has no parent, an invalid QModelIndex is returned
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.rowCount"></a>
-
-#### rowCount
-
-```python
-def rowCount(index=QModelIndex())
-```
-
-Returns the number of rows under the given parent
-When the parent is valid it means that rowCount is returning the number of children of parent
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.columnCount"></a>
-
-#### columnCount
-
-```python
-def columnCount(index=QModelIndex())
-```
-
-Returns the number of columns for the children of the given parent
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.data"></a>
-
-#### data
-
-```python
-def data(index, role=Qt.DisplayRole)
-```
-
-Returns the data stored under the given role for the item referred to by the index
-
-<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.headerData"></a>
-
-#### headerData
-
-```python
-def headerData(section, orientation, role=Qt.DisplayRole)
-```
-
-Returns the data for the given role and section in the header with the specified orientation
 
 <a id="brighteyes_mcs.gui.main_window"></a>
 
@@ -1743,6 +1513,185 @@ Author: Luca Bega. Istituto Italiano di Tecnologia
 
 # brighteyes\_mcs.gui.ttm\_widget\_test
 
+
+<a id="brighteyes_mcs.gui.console_widget"></a>
+
+# brighteyes\_mcs.gui.console\_widget
+
+<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget"></a>
+
+## ConsoleWidget Objects
+
+```python
+class ConsoleWidget(RichJupyterWidget)
+```
+
+
+
+<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.push_vars"></a>
+
+#### push\_vars
+
+```python
+def push_vars(variableDict)
+```
+
+Given a dictionary containing name / value pairs, push those variables
+to the Jupyter console widget
+
+<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.clear"></a>
+
+#### clear
+
+```python
+def clear()
+```
+
+Clears the terminal
+
+<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.print_text"></a>
+
+#### print\_text
+
+```python
+def print_text(text)
+```
+
+Prints some plain text to the console
+
+<a id="brighteyes_mcs.gui.console_widget.ConsoleWidget.execute_command"></a>
+
+#### execute\_command
+
+```python
+def execute_command(command, hidden=False)
+```
+
+Execute a command in the frame of the console widget
+
+<a id="brighteyes_mcs.gui.dfd_widget"></a>
+
+# brighteyes\_mcs.gui.dfd\_widget
+
+<a id="brighteyes_mcs.gui.dfd_widget.showFLIM"></a>
+
+#### showFLIM
+
+```python
+def showFLIM(intensity,
+             lifetime,
+             bounds_Tau=None,
+             bounds_Int=None,
+             satFactor=0.657,
+             outOfBoundsHue=0.8,
+             invertColormap=False,
+             fig=None)
+```
+
+Display together the lifetime and intensity images with a proper colormap.
+Referring to the HSV color model:
+Intensity values are mapped in Value
+Lifetime values are mapped in Hue
+If the lifetime of a pixel is outside the interval [minInt, maxInt],
+that pixel is rendered with Hue outOfBoundsHue (default: violet)
+
+Input parameters
+intensityIm:        Pixel values are photon counts.
+lifetimeIm:         Pixel values are lifetime values.
+
+bounds_Tau
+    minTau:             minimum lifetime value of the colorbar
+    maxTau:             maximum lifetime value of the colorbar
+bounds_Int
+    minInt:             minimum intensity value of the colorbar
+    maxInt:             maximum intensity value of the colorbar
+invertColormap:     (False)
+outOfBoundsHue:      Hue to render the out of bounds pixels (0.8)
+satFactor:           The span of the Hue space (0.657)
+
+Last Modified May 2022 by Alessandro Zunino
+Based on the MATLAB function written by Giorgio Tortarolo
+
+<a id="brighteyes_mcs.gui.dfd_widget_design"></a>
+
+# brighteyes\_mcs.gui.dfd\_widget\_design
+
+<a id="brighteyes_mcs.gui.dict_to_tree"></a>
+
+# brighteyes\_mcs.gui.dict\_to\_tree
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel"></a>
+
+## TreeModel Objects
+
+```python
+class TreeModel(QAbstractItemModel)
+```
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.index"></a>
+
+#### index
+
+```python
+def index(row, column, index=QModelIndex())
+```
+
+Returns the index of the item in the model specified by the given row, column and parent index
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.parent"></a>
+
+#### parent
+
+```python
+def parent(index)
+```
+
+Returns the parent of the model item with the given index
+If the item has no parent, an invalid QModelIndex is returned
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.rowCount"></a>
+
+#### rowCount
+
+```python
+def rowCount(index=QModelIndex())
+```
+
+Returns the number of rows under the given parent
+When the parent is valid it means that rowCount is returning the number of children of parent
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.columnCount"></a>
+
+#### columnCount
+
+```python
+def columnCount(index=QModelIndex())
+```
+
+Returns the number of columns for the children of the given parent
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.data"></a>
+
+#### data
+
+```python
+def data(index, role=Qt.DisplayRole)
+```
+
+Returns the data stored under the given role for the item referred to by the index
+
+<a id="brighteyes_mcs.gui.dict_to_tree.TreeModel.headerData"></a>
+
+#### headerData
+
+```python
+def headerData(section, orientation, role=Qt.DisplayRole)
+```
+
+Returns the data for the given role and section in the header with the specified orientation
+
+
+
 <a id="brighteyes_mcs.gui"></a>
 
 # brighteyes\_mcs.gui
@@ -3049,3 +2998,52 @@ This script calculate and shows the shift vector of the last ascquired image.
 
 np.squeeze(data)
 
+<a id="compile_cython"></a>
+
+# compile\_cython
+
+<a id="compile_cython.build_cython_with_vs"></a>
+
+#### build\_cython\_with\_vs
+
+```python
+def build_cython_with_vs()
+```
+
+Builds the Cython part of the code using Visual Studio (MSVC).
+
+<a id="compile_cython.build_cython_with_msys2"></a>
+
+#### build\_cython\_with\_msys2
+
+```python
+def build_cython_with_msys2(msys2_path)
+```
+
+Builds the Cython part of the code using MSYS2 (mingw32).
+
+<a id="create_links"></a>
+
+# create\_links
+
+<a id="create_links.path"></a>
+
+#### path
+
+This is where the shortcut will be created
+
+<a id="create_links.target"></a>
+
+#### target
+
+directory to which the shortcut is created
+
+<a id="create_links.path"></a>
+
+#### path
+
+This is where the shortcut will be created
+
+<a id="download_firmware"></a>
+
+# download\_firmware
