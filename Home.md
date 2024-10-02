@@ -55,7 +55,7 @@ single-photon time-tagging microscopy therefore fluorescence spectroscopy, fluor
 # Requirements 
 
 ## Software
-- Windows OS
+- Windows OS x64
 - Python **3.10**
 - - Download [installer](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)
 - - Or `winget install -e --id Python.Python.3.10`
@@ -67,7 +67,7 @@ single-photon time-tagging microscopy therefore fluorescence spectroscopy, fluor
 - A **C compiler** installer, either
   - GCC [MSYS2](https://www.msys2.org/) (`winget install -e --id MSYS2.MSYS2`)
   - or Microsoft Visual Studio with C++ build tools.
-
+- Display resolution >= 1920×1080 (FullHD)
 
 ## Hardware
 BrightEyes-MCS supports only FPGA from NI. At the moment the bitfile are built for the following boards.
@@ -85,8 +85,6 @@ BrightEyes-MCS supports only FPGA from NI. At the moment the bitfile are built f
 
 ## Input & Output connections
 The I/O table depeands by the firmware. The tables are available on the documentations of [BrightEyes-MCSLL](https://github.com/VicidominiLab/BrightEyes-MCSLL)
-
-
 
 
 
@@ -116,6 +114,7 @@ Once installed you will have the link with icon of BrightEyes-MCS and on your De
 ## Minimal Configuration
 
 ### Firmware selection.
+![image](https://github.com/user-attachments/assets/9e8dca6b-9ddf-4240-b3a9-b19680164b41)
 
 The firmware must be chosen according to your hardware.
 Please check from [BrightEyes-MCSLL](https://github.com/VicidominiLab/BrightEyes-MCSLL) documentation.
@@ -129,10 +128,13 @@ In the case you need to use a second NI FPGA acting as DAC/ADC ("double-board" f
 In case you do not use a "double-board" firmware "FPGA 2nd BitFile" and "FPGA 2nd Addr." must be let empty.
 
 ### Calibration
+![image](https://github.com/user-attachments/assets/a054607d-e965-4fc8-974d-66e0e9850789)
 
 In the bottom-left panel select the tab "Adv." then the internal tab "Calibration". Here you can set the calibration factor (µm/V) for each axis of your microscope.
 
 ### Voltage Ranges
+![image](https://github.com/user-attachments/assets/8ca5fd62-6fc6-493d-8cbb-e3beabd130c8)
+
 In the bottom-left panel select the tab "Adv." then the internal tab "Limits".
 In the section "Set Voltage Ranges" you can set the voltage hardware limit of your positioning system.
 
@@ -141,11 +143,15 @@ In the section "Offset" you can set the voltage offset of the center of your pos
 **PLEASE TO AVOID HARDWARE DAMAGE PLEASE SET THESE PARAMETERS ACCORDING YOUR HARWARE**
 
 ### Destination Folder
+![image](https://github.com/user-attachments/assets/57638255-aff9-4a63-b53b-888dc77ca727)
+
 In the bottom-left panel select the tab "File". Here you can set the destination folder.
 
 It is suggested to let the filename set to "DEFAULT.h5": this create automatically a filename with date and time like "data-30-12-2023-16-22-45.h5".
 
 ### Save the default configuration
+![image](https://github.com/user-attachments/assets/ac44d270-0e53-4f57-bfef-f4b0a20b5f1d)
+
 **REMIND TO SAVE YOUR DEFAULT CONFIGURATION**
 
 In the bottom-left panel select the tab "Adv." then the internal tab "Board configuration".
@@ -156,9 +162,12 @@ Then click to "Save .cfg file", you can use the default.cfg or another name, the
 ## Minimal usage instructions
 
 ### Position
+![image](https://github.com/user-attachments/assets/f74776c5-f5cc-40a7-a7b3-251c828e5c85)
+
 In the bottom-left panel select the tab "Position". Here you can set the parameter for the acquisiton like central position and range.
 
 ### Acquisition
+![image](https://github.com/user-attachments/assets/a8795824-e5c9-4990-8328-326de8b160cd)
 
 #### Preview
 This button start an infinite loop: the number of repetition is ignored. The data are NOT saved.
