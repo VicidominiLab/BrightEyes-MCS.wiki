@@ -1,6 +1,60 @@
+<a id="compile_cython"></a>
+
+# compile\_cython
+
+<a id="compile_cython.build_cython_with_vs"></a>
+
+#### build\_cython\_with\_vs
+
+```python
+def build_cython_with_vs()
+```
+
+Builds the Cython part of the code using Visual Studio (MSVC).
+
+<a id="compile_cython.build_cython_with_msys2"></a>
+
+#### build\_cython\_with\_msys2
+
+```python
+def build_cython_with_msys2(msys2_path)
+```
+
+Builds the Cython part of the code using MSYS2 (mingw32).
+
+<a id="create_links"></a>
+
+# create\_links
+
+<a id="create_links.path"></a>
+
+#### path
+
+This is where the shortcut will be created
+
+<a id="create_links.target"></a>
+
+#### target
+
+directory to which the shortcut is created
+
+<a id="create_links.path"></a>
+
+#### path
+
+This is where the shortcut will be created
+
+<a id="download_firmware"></a>
+
+# download\_firmware
+
 <a id="brighteyes_mcs"></a>
 
 # brighteyes\_mcs
+
+<a id="brighteyes_mcs.dumm"></a>
+
+# brighteyes\_mcs.dumm
 
 <a id="brighteyes_mcs.gui.console_widget"></a>
 
@@ -1805,9 +1859,136 @@ Initialise the runner function with passed args, kwargs.
 
 # brighteyes\_mcs.libs.plugin\_loader
 
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager"></a>
+
+## PluginsManager Objects
+
+```python
+class PluginsManager()
+```
+
+Manages the plugins for the main window application.
+
+**Attributes**:
+
+- `main_window` _QMainWindow_ - The main window of the application.
+- `plugin_instances` _dict_ - Dictionary to store plugin instances.
+- `trigger_register` _dict_ - Dictionary to store registered triggers.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.__init__"></a>
+
+#### \_\_init\_\_
+
+```python
+def __init__(main_window)
+```
+
+Initialize the PluginsManager.
+
+**Arguments**:
+
+- `main_window` _QMainWindow_ - The main window of the application.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.signal_emitted"></a>
+
+#### signal\_emitted
+
+```python
+@Slot()
+def signal_emitted(string)
+```
+
+Slot to handle emitted signals.
+
+**Arguments**:
+
+- `string` _str_ - The emitted signal string.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.plugin_list"></a>
+
+#### plugin\_list
+
+```python
+def plugin_list()
+```
+
+Get the list of available plugins.
+
+**Returns**:
+
+- `list` - List of available plugins.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.plugin_loader"></a>
+
+#### plugin\_loader
+
+```python
+def plugin_loader(plugin_name)
+```
+
+Load a plugin by name.
+
+**Arguments**:
+
+- `plugin_name` _str_ - The name of the plugin to load.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.instances"></a>
+
+#### instances
+
+```python
+def instances()
+```
+
+Get the instances of loaded plugins.
+
+**Returns**:
+
+- `dict` - Dictionary of plugin instances.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.addTab"></a>
+
+#### addTab
+
+```python
+def addTab(widget, caption)
+```
+
+Add a tab to the main window.
+
+**Arguments**:
+
+- `widget` _QWidget_ - The widget to add as a tab.
+- `caption` _str_ - The caption for the tab.
+
+<a id="brighteyes_mcs.libs.plugin_loader.PluginsManager.register_trigger"></a>
+
+#### register\_trigger
+
+```python
+def register_trigger(trigger_name, func)
+```
+
+Register a trigger with a function.
+
+**Arguments**:
+
+- `trigger_name` _str_ - The name of the trigger.
+- `func` _callable_ - The function to call when the trigger is emitted.
+
 <a id="brighteyes_mcs.libs.print_dec"></a>
 
 # brighteyes\_mcs.libs.print\_dec
+
+<a id="brighteyes_mcs.libs.print_dec.print_dec"></a>
+
+#### print\_dec
+
+```python
+def print_dec(*objects, sep=" ", end="\n", file=sys.stdout, flush=False)
+```
+
+A print "decorated": it add information about line and the file in which this command is called
 
 <a id="brighteyes_mcs.libs.processes.acquisition_loop_process"></a>
 
@@ -2646,6 +2827,9 @@ Reset the FCS process
 
 # brighteyes\_mcs.plugins.ao\_system.load\_plugin
 
+The load_plugin.py is the default loader of the plugin that can be modified in order to implement the plugin.
+Remind to add from .load_plugin import load_plugin in the __init__.py
+
 <a id="brighteyes_mcs.plugins.ao_system"></a>
 
 # brighteyes\_mcs.plugins.ao\_system
@@ -2658,9 +2842,24 @@ Reset the FCS process
 
 # brighteyes\_mcs.plugins.myplugin.load\_plugin
 
+The load_plugin.py is the default loader of the plugin that can be modified in order to implement the plugin.
+Remind to add from .load_plugin import load_plugin in the __init__.py
+The parameter plugin_manager allows to QWidget to the plugins
+plugin_manager.addTab(context["widget"], "myplugin")
+
 <a id="brighteyes_mcs.plugins.myplugin.plugin_form"></a>
 
 # brighteyes\_mcs.plugins.myplugin.plugin\_form
+
+<a id="brighteyes_mcs.plugins.myplugin.plugin_form.myForm"></a>
+
+## myForm Objects
+
+```python
+class myForm(Ui_Form)
+```
+
+An example of implementation of the QWidget used by the plugin
 
 <a id="brighteyes_mcs.plugins.myplugin"></a>
 
@@ -2674,9 +2873,27 @@ Reset the FCS process
 
 # brighteyes\_mcs.plugins.script\_launcher.load\_plugin
 
+The load_plugin.py is the default loader of the plugin that can be modified in order to implement the plugin.
+Remind to add from .load_plugin import load_plugin in the __init__.py
+The parameter plugin_manager allows to QWidget to the plugins
+plugin_manager.addTab(context["widget"], "myplugin")
+
 <a id="brighteyes_mcs.plugins.script_launcher.plugin_form"></a>
 
 # brighteyes\_mcs.plugins.script\_launcher.plugin\_form
+
+An example of implementation of the QWidget used by the plugin
+This script is can run also as stand-alone form.
+
+<a id="brighteyes_mcs.plugins.script_launcher.plugin_form.myForm"></a>
+
+## myForm Objects
+
+```python
+class myForm(Ui_Form, QWidget)
+```
+
+An example of implementation of the QWidget used by the plugin
 
 <a id="brighteyes_mcs.plugins.script_launcher"></a>
 
@@ -2697,6 +2914,9 @@ Reset the FCS process
 <a id="scripts.ffs_analysis_script"></a>
 
 # scripts.ffs\_analysis\_script
+
+Script that can be launched directly on the ScriptLauncher.
+Calculate and shows the FSC correlation of the last data acquired.
 
 <a id="scripts.ffs_analysis_script.chunksize"></a>
 
@@ -2774,6 +2994,12 @@ from circFCS 2021-11-25
 
 # scripts.grid\_calibration
 
+Script that can be launched directly on the ScriptLauncher.
+This script can be used with by using a grid sample
+It calculates the distances between the grid cell,
+and it is useful to perform calculate the calibration factor
+of the positioner (galvo mirror)
+
 <a id="scripts.grid_calibration.calib_x"></a>
 
 #### calib\_x
@@ -2814,58 +3040,12 @@ um
 
 # scripts.shift\_vectors
 
+Script that can be launched directly on the ScriptLauncher.
+This script calculate and shows the shift vector of the last ascquired image.
+
 <a id="scripts.shift_vectors.dset"></a>
 
 #### dset
 
 np.squeeze(data)
 
-<a id="compile_cython"></a>
-
-# compile\_cython
-
-<a id="compile_cython.build_cython_with_vs"></a>
-
-#### build\_cython\_with\_vs
-
-```python
-def build_cython_with_vs()
-```
-
-Builds the Cython part of the code using Visual Studio (MSVC).
-
-<a id="compile_cython.build_cython_with_msys2"></a>
-
-#### build\_cython\_with\_msys2
-
-```python
-def build_cython_with_msys2(msys2_path)
-```
-
-Builds the Cython part of the code using MSYS2 (mingw32).
-
-<a id="create_links"></a>
-
-# create\_links
-
-<a id="create_links.path"></a>
-
-#### path
-
-This is where the shortcut will be created
-
-<a id="create_links.target"></a>
-
-#### target
-
-directory to which the shortcut is created
-
-<a id="create_links.path"></a>
-
-#### path
-
-This is where the shortcut will be created
-
-<a id="download_firmware"></a>
-
-# download\_firmware
