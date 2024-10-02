@@ -174,7 +174,7 @@ This button start an infinite loop: the number of repetition is ignored. The dat
 
 During the preview is possible to pan and zoom by point-drag the mouse and use the mouse wheel on the preview image. Double-click on it will move the center of the image to the position selected. Ctrl+Double-click will add a marker.
 
-#### Start
+#### Acquisition
 This button start the acquisition and automatically stop it and the data saved.
 
 #### List data saved
