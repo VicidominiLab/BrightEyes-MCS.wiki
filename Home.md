@@ -177,6 +177,9 @@ During the preview is possible to pan and zoom by point-drag the mouse and use t
 #### Start
 This button start the acquisition and automatically stop it and the data saved.
 
+#### List data saved
+![image](https://github.com/user-attachments/assets/bdaf8d4a-720f-4990-8d2a-6ccbc15d5c50)
+
 
 ---
 
