@@ -294,6 +294,13 @@ It is present during the installation phase a graphical tool to download and ext
 In case of issues it is possible download directly from the repository of [BrightEyes-MCSLL](https://github.com/VicidominiLab/BrightEyes-MCSLL).
 
 
+## Referencing BrightEyes-MCS
+
+If this software is part of your research, please acknowledge it by citing:
+
+- BrightEyes-MCS: a control software for multichannel scanning microscopy. _Donato et al._, Journal of Open Source Software (2024), 9(103), 7125, doi: https://doi.org/10.21105/joss.07125
+
+
 # Community Guidelines
 
 We welcome contributions to BrightEyes-MCS from the community. Below are the general guidelines for those who want to get involved:
