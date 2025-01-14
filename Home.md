@@ -347,8 +347,10 @@ The authors are thanked for their valuable contributions. Below is a breakdown o
 
 
 # Reference
-- A robust and versatile platform for image scanning microscopy enabling super-resolution FLIM. _Castello, M., Tortarolo, G., Buttafava, M. et al._ Nature Methods 16, 175–178 (2019). doi: https://doi.org/10.1038/s41592-018-0291-9
+- BrightEyes-MCS: a control software for multichannel scanning microscopy. _Donato et al._, Journal of Open Source Software (2024), 9(103), 7125, doi: https://doi.org/10.21105/joss.07125
+
+- A robust and versatile platform for image scanning microscopy enabling super-resolution FLIM. _Castello M. et al._ Nature Methods 16, 175–178 (2019). doi: https://doi.org/10.1038/s41592-018-0291-9
 
 
-- A Compact and Effective Photon-Resolved Image Scanning Microscope. _Giorgio Tortarolo, Alessandro Zunino, Simonluca Piazza, Mattia Donato, Sabrina Zappone, Agnieszka Pierzyńska-Mach, Marco Castello, Giuseppe Vicidomini_ 
+- A Compact and Effective Photon-Resolved Image Scanning Microscope. _Tortarolo G. et al._ 
 [Advanced Photonics, Vol. 6, Issue 1](https://www.spiedigitallibrary.org/journals/advanced-photonics/volume-6/issue-1), 016003 (January 2024). doi: https://doi.org/10.1117/1.AP.6.1.016003
