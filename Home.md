@@ -56,9 +56,9 @@ single-photon time-tagging microscopy therefore fluorescence spectroscopy, fluor
 
 ## Software
 - Windows OS x64
-- Python **3.10**
-- - Download [installer](https://www.python.org/ftp/python/3.10.8/python-3.10.8-amd64.exe)
-- - Or `winget install -e --id Python.Python.3.10`
+- Python **3.13**
+- - Download [installer](https://www.python.org/ftp/python/3.13.0/python-3.13.0-amd64.exe)
+- - Or `winget install -e --id Python.Python.3.13`
 - Git
 - - [Git for Windows] (https://gitforwindows.org/)
 - - Or `winget install -e --id Git.Git`
@@ -97,7 +97,7 @@ There are two possibility:
 - Or clone the repo:
 - - `git clone https://github.com/VicidominiLab/BrightEyes-MCS.git`
 
-Python **3.10** and the MSYS2 or Visual Studio C++ MUST BE installed before run the installer!
+Python **3.13** and the MSYS2 or Visual Studio C++ MUST BE installed before run the installer!
 
 From the cmd.exe (NOT powershell!)
 
