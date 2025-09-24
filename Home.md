@@ -57,7 +57,7 @@ single-photon time-tagging microscopy therefore fluorescence spectroscopy, fluor
 ## Software
 - Windows OS x64
 - Python **3.13**
-- - Download [installer](https://www.python.org/ftp/python/3.13.0/python-3.13.0-amd64.exe)
+- - Download [installer](https://www.python.org/ftp/python/3.13.0/python-3.13.0-amd64.exe) [Please remind to check the options "Add Python to PATH"]
 - - Or `winget install -e --id Python.Python.3.13`
 - Git
 - - [Git for Windows] (https://gitforwindows.org/)
@@ -87,27 +87,40 @@ BrightEyes-MCS supports only FPGA from NI. At the moment the bitfile are built f
 The I/O table depeands by the firmware. The tables are available on the documentations of [BrightEyes-MCSLL](https://github.com/VicidominiLab/BrightEyes-MCSLL)
 
 
+# Getting Started
+## Installation  
 
-# Getting started
-## Installation 
+1. **Create a folder** (for example, `BRIGHTEYES_FOLDER`) in your preferred location (e.g., `Documents`, `Desktop`, `C:\`, …).  
 
+2. **Obtain the BrightEyes-MCS code** using one of the following methods:  
 
-There are two possibility:
-- Download the [Zip](https://github.com/VicidominiLab/BrightEyes-MCS/archive/refs/heads/main.zip) of the repository and extract it where you prefer
-- Or clone the repo:
-- - `git clone https://github.com/VicidominiLab/BrightEyes-MCS.git`
+   - **Option 1 – Git (recommended for future updates):**  
+     Open the terminal (`cmd.exe`) in the folder you just created and run:  
+     `git clone https://github.com/VicidominiLab/BrightEyes-MCS.git`
 
-Python **3.13** and the MSYS2 or Visual Studio C++ MUST BE installed before run the installer!
+   - **Option 2 – Download ZIP:**  
+     Download the repository as a [ZIP file](https://github.com/VicidominiLab/BrightEyes-MCS/archive/refs/heads/main.zip), then extract it into your chosen folder (e.g., `BRIGHTEYES_FOLDER`).  
 
-From the cmd.exe (NOT powershell!)
+3. **Installer prerequisites:** 
+   - Python **3.13**  
+   - A C++ compiler (MSYS2 or Visual Studio C++).  
+     Please see **section Requirements** above.
 
-```
-cd BrightEyes-MCS
-install.bat
-```
+   ⚠️ **Important:** Reboot your computer **before proceeding** to ensure the requirements are correctly installed.  
 
-and following the instructions on the terminal.
-Once installed you will have the link with icon of BrightEyes-MCS and on your Desktop.
+4. **Run the installer:**  
+   Open the terminal **`cmd.exe`** (do **not** use PowerShell), navigate to the BrightEyes-MCS folder, and run:  
+
+   ```
+   cd BrightEyes-MCS
+   install.bat
+   ```
+
+   Follow the instructions in the terminal and make sure to select **Python 3.13** when prompted.  
+
+5. **After installation:**  
+   - A BrightEyes-MCS shortcut with icon will appear on your Desktop.  
+   - You will also find a shortcut to the BrightEyes Python virtual environment, which is useful for development.  
 
 # Example of usage
 
